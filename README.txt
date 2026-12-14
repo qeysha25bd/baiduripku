@@ -1,1 +1,0 @@
-Buka index.html di browser. Isi config.js dengan akun resmi. Untuk foto asli, masukkan JPG bernama 1.jpg, 2.jpg, dst ke folder assets/tradisional (7), modern (4), tempat-tisu (4), selendang (5). Placeholder SVG otomatis diganti jika JPG tersedia. Peta masih wilayah sementara; ubah iframe contact.html untuk lokasi resmi. Animasi pembuka muncul sekali per sesi tab.
