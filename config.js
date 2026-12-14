@@ -3,5 +3,5 @@ const BAIDURI = {
     instagram: 'baiduri.pku',
     tiktok: 'baiduri.pku',
     facebook: 'https://www.facebook.com/baiduri.pku',
-    maps: ''
+    maps: 'https://maps.app.goo.gl/fQ6117LQodHLCPoF9'
 };
