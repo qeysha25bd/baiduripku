@@ -1,0 +1,4 @@
+// Isi dengan data resmi Baiduri. Nomor WA menggunakan kode negara tanpa +.
+const BAIDURI = { whatsapp: '', instagram: '', tiktok: '', facebook: '', maps: '' };
+const urls = {whatsapp:()=>`https://wa.me/${BAIDURI.whatsapp.replace(/\D/g,'')}`,instagram:()=>`https://www.instagram.com/${BAIDURI.instagram.replace(/^@/,'')}/`,tiktok:()=>`https://www.tiktok.com/@${BAIDURI.tiktok.replace(/^@/,'')}`,facebook:()=>BAIDURI.facebook,maps:()=>BAIDURI.maps};
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-social]').forEach(a=>{const key=a.dataset.social;if(BAIDURI[key]){a.href=urls[key]();if(key==='whatsapp'&&a.dataset.product)a.href+='?text='+encodeURIComponent('Halo Baiduri, saya ingin bertanya tentang '+a.dataset.product);a.target='_blank';a.rel='noopener noreferrer'}else{a.href='#';a.addEventListener('click',e=>{e.preventDefault();alert('Data '+key+' resmi belum diisi di config.js.')})}})});
